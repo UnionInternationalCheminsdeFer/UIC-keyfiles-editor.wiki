@@ -7,5 +7,5 @@ Executale Application Version 1.6 included. The application includes a descripti
 
 
 Version 1.7
-- update java version for downloading key files with latest https protocoll version
+- updated java version for downloading key files with latest https protocoll version
 - algorithm name for elliptic curve signatures
